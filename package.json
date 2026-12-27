@@ -6,7 +6,7 @@
   "author": "unknown",
   "license": "MIT",
   "engines": {
-    "node": "^24.1"
+    "node": "^24.16"
   },
   "scripts": {
     "dev": "astro dev",
